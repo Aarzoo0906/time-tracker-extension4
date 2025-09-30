@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 300px;
+}
+
+h2 {
+  text-align: center;
+  color: #ff6600;
+}
+
+#report {
+  margin-top: 10px;
+  max-height: 250px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #e65c00;
+}
